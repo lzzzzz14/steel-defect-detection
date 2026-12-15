@@ -213,6 +213,8 @@ Core ML 转换与量化、Mac 上的延迟基准、iPhone 真机验证。`coreml
 
 ### 5.1 Mac mini 首次上手
 
+首次 clone 用 HTTPS 即可（公开仓库，不需要登录）：
+
 ```bash
 git clone https://github.com/lzzzzz14/steel-defect-detection.git
 cd steel-defect-detection
@@ -221,6 +223,29 @@ pip install torch torchvision
 pip install -r requirements.txt
 pip install "coremltools>=8.0"
 ```
+
+**配置 SSH（只在需要 push 时做一次）**：GitHub 早已停用账号密码推送，也不要用 PAT，用本机 SSH key：
+
+```bash
+# 1) 生成 Mac 专用密钥（无口令）；已有 ~/.ssh/id_ed25519 的可跳过这步
+ssh-keygen -t ed25519 -C "你的邮箱" -f ~/.ssh/id_ed25519_github -N ""
+cat ~/.ssh/id_ed25519_github.pub
+# 2) 复制输出的整行（ssh-ed25519 开头），打开 https://github.com/settings/ssh/new
+#    → Key type: Authentication Key → 粘贴 → Add SSH key
+# 3) 若 22 端口不通（国内宽带常见），在 ~/.ssh/config 追加：
+#    Host github.com
+#        HostName ssh.github.com
+#        Port 443
+#        User git
+#        IdentityFile ~/.ssh/id_ed25519_github
+#        IdentitiesOnly yes
+# 4) 验证：看到 "Hi lzzzzz14! You've successfully authenticated" 即成功
+ssh -T git@github.com
+# 5) 若最初用 HTTPS clone 的，把 remote 换成 SSH（之后 push/pull 都不用输密码）
+git remote set-url origin git@github.com:lzzzzz14/steel-defect-detection.git
+```
+
+> 公钥可以公开（贴到 GitHub、写进 README 都没关系）；私钥 `~/.ssh/id_ed25519_github` 绝不要发给任何人或放进仓库。
 
 取数据（Core ML 脚本默认用 `data/gc10det/images/test` 的第一张图做探针；也可以自己 `--image` 指定一张图）：
 
