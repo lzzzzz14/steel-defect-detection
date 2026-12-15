@@ -1,0 +1,4 @@
+# Keep text files LF on every platform (Windows dev box + macOS), binaries untouched.
+* text=auto eol=lf
+*.pt binary
+*.onnx binary

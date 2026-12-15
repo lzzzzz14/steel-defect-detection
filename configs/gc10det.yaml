@@ -1,0 +1,19 @@
+# `path` is rewritten at runtime by scripts/gc10_utils.py (absolute path of the
+# local dataset). Keep a relative value here; put the dataset in <repo>/data/gc10det
+# or set the GC10_DET_DIR environment variable.
+path: data/gc10det
+train: images/train
+val: images/valid
+test: images/test
+nc: 10
+names:
+  0: crease
+  1: crescent_gap
+  2: inclusion
+  3: oil_spot
+  4: punching_hole
+  5: rolled_pit
+  6: silk_spot
+  7: waist_folding
+  8: water_spot
+  9: welding_line

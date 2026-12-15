@@ -1,0 +1,52 @@
+{
+  "onnx": "models/gc10det-yolov8n-640-opset17.onnx",
+  "size_mb": 12.78,
+  "sha256": "1a3b53d8486916ca7de7a03c3cd0aab2bb4906a4a3a8a72631cda98ba55e3161",
+  "inputs": [
+    [
+      "images",
+      [
+        1,
+        3,
+        640,
+        640
+      ]
+    ]
+  ],
+  "outputs": [
+    [
+      "output0",
+      [
+        1,
+        14,
+        8400
+      ]
+    ]
+  ],
+  "dummy_output_shape": [
+    1,
+    14,
+    8400
+  ],
+  "opset": 17,
+  "simplify": true,
+  "export_seconds": 1.4,
+  "node_count": 233,
+  "op_types": [
+    "Add",
+    "Concat",
+    "Conv",
+    "Div",
+    "MaxPool",
+    "Mul",
+    "Reshape",
+    "Resize",
+    "Sigmoid",
+    "Slice",
+    "Softmax",
+    "Split",
+    "Sub",
+    "Transpose"
+  ],
+  "gpu_node_count": 0
+}

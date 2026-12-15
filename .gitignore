@@ -1,0 +1,15 @@
+# local artefacts (dataset, weights, model binaries, experiment outputs)
+data/
+weights/
+models/
+runs/
+report/*.log
+report/*.html
+STOP.flag
+
+# python / OS
+__pycache__/
+*.pyc
+.venv/
+*.part
+.DS_Store

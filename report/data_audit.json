@@ -1,0 +1,147 @@
+{
+  "classes": [
+    "crease",
+    "crescent_gap",
+    "inclusion",
+    "oil_spot",
+    "punching_hole",
+    "rolled_pit",
+    "silk_spot",
+    "waist_folding",
+    "water_spot",
+    "welding_line"
+  ],
+  "splits": {
+    "train": {
+      "images": 1840,
+      "label_files": 1840,
+      "empty_label_files": 7,
+      "missing_labels": 0,
+      "orphan_labels": 0,
+      "bad_lines": 0,
+      "boxes": 2848,
+      "boxes_per_image": 1.548,
+      "class_counts": {
+        "crease": 55,
+        "crescent_gap": 207,
+        "inclusion": 276,
+        "oil_spot": 453,
+        "punching_hole": 263,
+        "rolled_pit": 77,
+        "silk_spot": 698,
+        "waist_folding": 115,
+        "water_spot": 286,
+        "welding_line": 418
+      },
+      "images_with_class": {
+        "crease": 42,
+        "crescent_gap": 207,
+        "inclusion": 160,
+        "oil_spot": 195,
+        "punching_hole": 263,
+        "rolled_pit": 43,
+        "silk_spot": 587,
+        "waist_folding": 115,
+        "water_spot": 243,
+        "welding_line": 417
+      }
+    },
+    "valid": {
+      "images": 230,
+      "label_files": 230,
+      "empty_label_files": 0,
+      "missing_labels": 0,
+      "orphan_labels": 0,
+      "bad_lines": 0,
+      "boxes": 349,
+      "boxes_per_image": 1.517,
+      "class_counts": {
+        "crease": 8,
+        "crescent_gap": 24,
+        "inclusion": 41,
+        "oil_spot": 63,
+        "punching_hole": 25,
+        "rolled_pit": 7,
+        "silk_spot": 79,
+        "waist_folding": 18,
+        "water_spot": 39,
+        "welding_line": 45
+      },
+      "images_with_class": {
+        "crease": 7,
+        "crescent_gap": 23,
+        "inclusion": 24,
+        "oil_spot": 31,
+        "punching_hole": 25,
+        "rolled_pit": 2,
+        "silk_spot": 66,
+        "waist_folding": 15,
+        "water_spot": 39,
+        "welding_line": 45
+      }
+    },
+    "test": {
+      "images": 230,
+      "label_files": 230,
+      "empty_label_files": 1,
+      "missing_labels": 0,
+      "orphan_labels": 0,
+      "bad_lines": 0,
+      "boxes": 366,
+      "boxes_per_image": 1.591,
+      "class_counts": {
+        "crease": 11,
+        "crescent_gap": 34,
+        "inclusion": 30,
+        "oil_spot": 53,
+        "punching_hole": 41,
+        "rolled_pit": 1,
+        "silk_spot": 107,
+        "waist_folding": 10,
+        "water_spot": 29,
+        "welding_line": 50
+      },
+      "images_with_class": {
+        "crease": 4,
+        "crescent_gap": 34,
+        "inclusion": 17,
+        "oil_spot": 24,
+        "punching_hole": 41,
+        "rolled_pit": 1,
+        "silk_spot": 81,
+        "waist_folding": 10,
+        "water_spot": 28,
+        "welding_line": 50
+      }
+    }
+  },
+  "overall": {
+    "images": 2300,
+    "boxes": 3563,
+    "class_counts": {
+      "crease": 74,
+      "crescent_gap": 265,
+      "inclusion": 347,
+      "oil_spot": 569,
+      "punching_hole": 329,
+      "rolled_pit": 85,
+      "silk_spot": 884,
+      "waist_folding": 143,
+      "water_spot": 354,
+      "welding_line": 513
+    },
+    "imbalance_max_over_min": 11.9,
+    "box_area_pct": {
+      "p10": 0.00225,
+      "p25": 0.00533,
+      "p50": 0.03484,
+      "p75": 0.08518,
+      "p90": 0.2062
+    },
+    "small_boxes_area_lt_1pct": 0.311,
+    "small_boxes_area_lt_0.25pct": 0.11,
+    "image_sizes": {
+      "2048x1000": 2300
+    }
+  }
+}

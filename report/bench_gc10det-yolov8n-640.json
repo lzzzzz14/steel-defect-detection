@@ -1,0 +1,80 @@
+{
+  "onnx": "models/gc10det-yolov8n-640.onnx",
+  "imgsz": 640,
+  "image": "img_01_3436789500_00004.jpg",
+  "orig_shape": [
+    1000,
+    2048
+  ],
+  "providers": [
+    "AzureExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "device_torch": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "parity": [
+    {
+      "image": "img_01_3436789500_00004.jpg",
+      "max_abs_diff": 0.523712,
+      "onnx_dets": 1,
+      "torch_dets": 1
+    },
+    {
+      "image": "img_01_424799300_01133.jpg",
+      "max_abs_diff": 0.630737,
+      "onnx_dets": 2,
+      "torch_dets": 2
+    },
+    {
+      "image": "img_01_424826300_00950.jpg",
+      "max_abs_diff": 0.40799,
+      "onnx_dets": 2,
+      "torch_dets": 2
+    }
+  ],
+  "max_abs_diff": 0.630737,
+  "latency_ms": {
+    "ort_cpu_preprocess": {
+      "mean": 5.58,
+      "median": 5.87,
+      "p95": 6.81,
+      "min": 3.15,
+      "n": 50
+    },
+    "ort_cpu_inference": {
+      "mean": 24.99,
+      "median": 24.9,
+      "p95": 27.43,
+      "min": 21.89,
+      "n": 50
+    },
+    "ort_cpu_postprocess": {
+      "mean": 0.62,
+      "median": 0.61,
+      "p95": 0.78,
+      "min": 0.39,
+      "n": 50
+    },
+    "ort_cpu_end_to_end": {
+      "mean": 31.18,
+      "median": 31.08,
+      "p95": 34.17,
+      "min": 27.59,
+      "n": 50
+    },
+    "torch_inference_only": {
+      "mean": 6.76,
+      "median": 6.54,
+      "p95": 7.85,
+      "min": 5.89,
+      "n": 50
+    },
+    "torch_predict_end_to_end": {
+      "mean": 111.6,
+      "median": 112.28,
+      "p95": 118.38,
+      "min": 99.68,
+      "n": 20
+    }
+  },
+  "note": "ORT benchmark on CPU; PyTorch reference on CUDA. Batch=1, single image, clock as measured."
+}

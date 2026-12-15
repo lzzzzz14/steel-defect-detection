@@ -1,0 +1,54 @@
+{
+  "onnx": "models/gc10det-yolov8n-640-opset17-int8.onnx",
+  "size_mb": 3.59,
+  "imgsz": 640,
+  "image": "img_01_3436789500_00004.jpg",
+  "orig_shape": [
+    1000,
+    2048
+  ],
+  "ort_version": "1.32.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.14",
+  "providers": [
+    "AzureExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "threads": "default",
+  "runs": 50,
+  "latency_ms": {
+    "preprocess": {
+      "mean": 4.92,
+      "median": 4.28,
+      "p95": 8.09,
+      "min": 3.34,
+      "n": 50
+    },
+    "inference": {
+      "mean": 17.05,
+      "median": 16.57,
+      "p95": 21.77,
+      "min": 13.75,
+      "n": 50
+    },
+    "postprocess": {
+      "mean": 0.4,
+      "median": 0.35,
+      "p95": 0.56,
+      "min": 0.24,
+      "n": 50
+    },
+    "end_to_end": {
+      "mean": 22.36,
+      "median": 21.34,
+      "p95": 29.49,
+      "min": 17.37,
+      "n": 50
+    }
+  },
+  "dets_on_probe_image": 0,
+  "score_range": [
+    0.0,
+    0.0
+  ]
+}

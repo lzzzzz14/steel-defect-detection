@@ -1,0 +1,20 @@
+# Core Python dependencies. Tested on Windows 11 + Python 3.13 with PyTorch 2.14.1+cu126
+# (RTX 4060 Laptop 8 GB).
+#
+# PyTorch is installed separately because the wheel depends on the platform:
+#   Windows + NVIDIA GPU:
+#     pip install --index-url https://download.pytorch.org/whl/cu126 torch==2.14.1 torchvision==0.29.1
+#   macOS (Apple Silicon, MPS):
+#     pip install torch torchvision
+#
+# If a pinned version has no wheel for your Python / OS, drop the "==x.y.z" part.
+ultralytics==8.4.237
+onnx==1.23.2
+onnxruntime==1.32.0
+onnxslim==0.1.99
+opencv-python==5.1.0.95
+numpy==2.5.4
+pillow==13.0.0
+pandas==3.1.2
+matplotlib==3.11.2
+pyyaml==6.0.4

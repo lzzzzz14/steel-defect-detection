@@ -1,0 +1,14 @@
+{
+  "onnx_fp32": "models/gc10det-yolov8n-640-opset17.onnx",
+  "onnx_int8": "models/gc10det-yolov8n-640-opset17-int8-headfp32.onnx",
+  "size_mb_fp32": 12.78,
+  "size_mb_int8": 6.23,
+  "n_calib": 200,
+  "int8_test_metrics": {
+    "metrics/precision(B)": 0.6908,
+    "metrics/recall(B)": 0.5111,
+    "metrics/mAP50(B)": 0.5949,
+    "metrics/mAP50-95(B)": 0.2833,
+    "fitness": 0.2833
+  }
+}
